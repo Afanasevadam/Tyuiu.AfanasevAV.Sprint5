@@ -4,4 +4,9 @@
     <Project Path="Tyuiu.AfanasevAV.Sprint5.Task0.V23.Test/Tyuiu.AfanasevAV.Sprint5.Task0.V23.Test.csproj" />
     <Project Path="Tyuiu.AfanasevAV.Sprint5.Task0.V23/Tyuiu.AfanasevAV.Sprint5.Task0.V23.csproj" />
   </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.AfanasevAV.Sprint5.Task1.V30.Lib/Tyuiu.AfanasevAV.Sprint5.Task1.V30.Lib.csproj" />
+    <Project Path="Tyuiu.AfanasevAV.Sprint5.Task1.V30.Test/Tyuiu.AfanasevAV.Sprint5.Task1.V30.Test.csproj" />
+    <Project Path="Tyuiu.AfanasevAV.Sprint5.Task1.V30/Tyuiu.AfanasevAV.Sprint5.Task1.V30.csproj" />
+  </Folder>
 </Solution>
